@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://www.gustavofurtado.com/PapeRanger/">Documentation</a></b>
+  <b><a href="https://www.gustavofurtado.com/PapeRanger/docs/">Documentation</a></b>
 </p>
 
 IDs, exam results, receipts, contracts, vaccination cards: photograph a document with your phone
@@ -20,7 +20,7 @@ IDs, exam results, receipts, contracts, vaccination cards: photograph a document
 
 The name is *papelada* (Portuguese for "paperwork", or more precisely "a pile of papers")
 plus a ranger to keep it in order. Up to v0.4 it was called Papelada; see
-[upgrading from Papelada](https://www.gustavofurtado.com/PapeRanger/installation/#upgrading-from-papelada).
+[upgrading from Papelada](https://www.gustavofurtado.com/PapeRanger/docs/installation/#upgrading-from-papelada).
 
 ## Installation
 
@@ -35,7 +35,7 @@ docker compose up -d
 ```
 
 Then open http://localhost:8080. The settings in `.env` are explained in the
-[installation guide](https://www.gustavofurtado.com/PapeRanger/installation/).
+[installation guide](https://www.gustavofurtado.com/PapeRanger/docs/installation/).
 
 ## Features
 
