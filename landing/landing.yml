@@ -1,0 +1,70 @@
+# Landing page for PapeRanger: check and render with
+#   python3 ~/repositories/rpg-icons/landing/landing.py build PapeRanger
+# Write for someone who has never heard of the app: what it does for them, not how it works.
+name: PapeRanger
+tagline: household paperwork, self-hosted
+class: ranger
+url: https://www.gustavofurtado.com/PapeRanger/
+icon: docs/assets/icon.png
+icon_alt: "PapeRanger icon: a hooded ranger with a bow under a full moon"
+favicon: docs/assets/favicon.png
+card: docs/assets/readme-banner.webp
+links:
+  start: docs/installation/
+  source: https://github.com/GusFurtado/PapeRanger
+  releases: https://github.com/GusFurtado/PapeRanger/releases
+hero:
+  title: Every household paper, one tap away.
+  lede: >-
+    Photograph IDs, exam results, receipts and contracts with your phone, file them by
+    person, pet or car, and find them again in seconds. It runs on your own computer, so
+    your papers never leave home.
+  note: Free and open source · English and Português
+  shots:
+    - src: docs/assets/screenshot-list.png
+      alt: A section's documents, with search, tag filters and expiry badges
+    - src: docs/assets/screenshot-document.png
+      alt: A passport, with its expiry date
+tour:
+  title: From the kitchen table to the right folder.
+  text: No scanner, no shoebox, no digging through the camera roll. The documents in these pictures are made up.
+  moments:
+    - title: Organised your way
+      text: One section for each person, pet, car or house, and tags like Health or Travel that cut across them. Search finds any title.
+      shot: docs/assets/screenshot-list.png
+      alt: Documents of one section, with search, filters and expiry badges
+    - title: Never miss an expiry
+      text: Give a passport or an insurance policy its expiry date, and it gets a badge a month before it runs out.
+      shot: docs/assets/screenshot-document.png
+      alt: A document, with its expiry date and the path of its file
+    - title: Photos that look scanned
+      text: Crop, straighten and give a phone photo a clean "scanned" look. The original is always kept, so any edit can be undone.
+      shot: docs/assets/screenshot-editor.png
+      alt: The page editor cropping a photographed card, with the scanned look on
+promises:
+  title: Yours, in every sense of the word.
+  items:
+    - icon: house
+      title: Stays at home
+      text: No account, no cloud, no ads. Nothing is sent anywhere.
+    - icon: folder
+      title: Plain folders
+      text: Files keep readable names in ordinary folders, so you can open or back them up without the app.
+    - icon: lock
+      title: Lock it if you like
+      text: Optional encryption and a password, switched on whenever you want.
+    - icon: smartphone
+      title: Made for the phone
+      text: Multi-page documents straight from the camera, plus PDFs and any other file.
+    - icon: file-down
+      title: One PDF when you need it
+      text: Download a document, or a whole selection, as a single PDF to send on.
+    - icon: palette
+      title: Six colour themes
+      text: Each in light and dark, named after RPG classes.
+close:
+  title: Give your paperwork a home.
+  text: >-
+    PapeRanger runs on a home server, a NAS or any always-on computer. Setting it up takes
+    a few minutes if you already use Docker; the guide walks you through it.
+  needs: Needs Docker with Compose · then open it from any phone or browser at home
